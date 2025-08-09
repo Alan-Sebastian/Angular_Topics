@@ -1,0 +1,20 @@
+<div class="row">
+    <div class="col-3" [ngClass]="displayColor">
+
+        div 1
+
+    </div>
+</div>
+
+<div class="row">
+    <div class="col-3">
+
+        <button class="bg-danger" (click)="success('bg-danger')">show success</button>
+        <button class="bg-info" (click)="danger('bg-info')">show danger</button>
+
+    </div>
+</div>
+
+<input type="text" placeholder="enter a color name" [(ngModel)]="displayColor">
+
+

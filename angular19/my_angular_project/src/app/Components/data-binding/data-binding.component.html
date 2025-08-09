@@ -1,0 +1,40 @@
+
+<!-- interpolation binding -->
+<h2>{{name}}</h2> 
+<p>{{age}}</p>
+
+
+<!-- property binding -->
+<div class="input-param">   
+
+    <input type="text" [placeholder]="placeholder" >
+</div>
+<!-- <button (click)="submit()">Submit</button> -->
+
+<select (change)="oncitychange()">
+    <option value="Mumabai">Mumabai</option>
+    <option value="chennai">chennai</option>
+    <option value="delhi">delhi</option>
+    <option value="kochi">kochi</option>
+</select>
+
+
+ <!-- two-way data binding  -->
+
+ <div class="row">
+    <input type="text" [(ngModel)]="name" placeholder="your name">
+    <p>{{name}}</p>
+ </div>
+
+ <div class="select-city mt-3">
+    <select [(ngModel)]="city">
+        <option value="Mumabai">Mumabai</option>
+        <option value="chennai">chennai</option>
+        <option value="delhi">delhi</option>
+        <option value="kochi">kochi</option>
+    </select>
+ </div>
+
+ <p class="disp mt-4">you are from {{city}}</p>
+
+

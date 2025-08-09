@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\model\\dto\\addcontactsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\model\\dto\\addcontactsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\model\\domain\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\model\\domain\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\automapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\automapper\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|c:\\users\\emvigo-user\\desktop\\api\\api\\api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F4A6F0CC-A59E-4C6C-A872-7CEF3809E261}|API\\API.csproj|solutionrelative:api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddContactsDto.cs",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Model\\DTO\\AddContactsDto.cs",
+              "RelativeDocumentMoniker": "API\\Model\\DTO\\AddContactsDto.cs",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Model\\DTO\\AddContactsDto.cs",
+              "RelativeToolTip": "API\\Model\\DTO\\AddContactsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T12:21:27.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Model\\Domain\\Contact.cs",
+              "RelativeDocumentMoniker": "API\\Model\\Domain\\Contact.cs",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Model\\Domain\\Contact.cs",
+              "RelativeToolTip": "API\\Model\\Domain\\Contact.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T12:21:24.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Automapper\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "API\\Automapper\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Automapper\\MappingProfile.cs",
+              "RelativeToolTip": "API\\Automapper\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T07:04:47.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\ContactController.cs",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "API\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T07:03:11.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "API.csproj",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\API.csproj",
+              "RelativeDocumentMoniker": "API\\API.csproj",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\API.csproj",
+              "RelativeToolTip": "API\\API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-03T08:24:34.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\WeatherForecast.cs",
+              "RelativeToolTip": "API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T08:21:26.296Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "C:\\Users\\EMVIGO-USER\\Desktop\\API\\API\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-03T08:21:23.72Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
